@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="sans-serif" font-size="14" fill="#1f2a44">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/>
+    </marker>
+  </defs>
+  <rect width="900" height="300" fill="#ffffff"/>
+
+  <!-- not separate -->
+  <text x="225" y="30" font-size="16" text-anchor="middle">combined</text>
+  <g text-anchor="middle">
+    <rect x="15" y="60" width="150" height="40" rx="6" fill="#eef3fb" stroke="#1f2a44"/>
+    <text x="90" y="85">kernel</text>
+    <rect x="15" y="120" width="150" height="40" rx="6" fill="#eef3fb" stroke="#1f2a44"/>
+    <text x="90" y="145">dpkg</text>
+    <rect x="15" y="180" width="150" height="40" rx="6" fill="#eef3fb" stroke="#1f2a44"/>
+    <text x="90" y="205">rpm</text>
+    <rect x="250" y="90" width="185" height="40" rx="6" fill="#ffffff" stroke="#1f2a44"/>
+    <text x="342" y="115">search on a page</text>
+    <rect x="250" y="150" width="185" height="40" rx="6" fill="#ffffff" stroke="#1f2a44"/>
+    <text x="342" y="175">vulnerability scan</text>
+  </g>
+  <g stroke="#1f2a44" stroke-width="1.2" marker-end="url(#arrow)">
+    <line x1="165" y1="80" x2="248" y2="104"/>
+    <line x1="165" y1="80" x2="248" y2="164"/>
+    <line x1="165" y1="140" x2="248" y2="110"/>
+    <line x1="165" y1="140" x2="248" y2="170"/>
+    <line x1="165" y1="200" x2="248" y2="116"/>
+    <line x1="165" y1="200" x2="248" y2="176"/>
+  </g>
+  <text x="225" y="262" text-anchor="middle">each purpose collects from each source it needs</text>
+
+  <line x1="450" y1="20" x2="450" y2="280" stroke="#1f2a44" stroke-width="0.5"/>
+
+  <!-- separate -->
+  <text x="675" y="30" font-size="16" text-anchor="middle">separated</text>
+  <g text-anchor="middle">
+    <rect x="465" y="60" width="130" height="40" rx="6" fill="#eef3fb" stroke="#1f2a44"/>
+    <text x="530" y="85">kernel</text>
+    <rect x="465" y="120" width="130" height="40" rx="6" fill="#eef3fb" stroke="#1f2a44"/>
+    <text x="530" y="145">dpkg</text>
+    <rect x="465" y="180" width="130" height="40" rx="6" fill="#eef3fb" stroke="#1f2a44"/>
+    <text x="530" y="205">rpm</text>
+    <rect x="625" y="60" width="50" height="160" rx="6" fill="#eaf6ec" stroke="#1f2a44"/>
+    <text x="650" y="145">kept</text>
+    <rect x="705" y="90" width="185" height="40" rx="6" fill="#ffffff" stroke="#1f2a44"/>
+    <text x="797" y="115">search on a page</text>
+    <rect x="705" y="150" width="185" height="40" rx="6" fill="#ffffff" stroke="#1f2a44"/>
+    <text x="797" y="175">vulnerability scan</text>
+  </g>
+  <g stroke="#1f2a44" stroke-width="1.2" marker-end="url(#arrow)">
+    <line x1="595" y1="80" x2="623" y2="80"/>
+    <line x1="595" y1="140" x2="623" y2="140"/>
+    <line x1="595" y1="200" x2="623" y2="200"/>
+    <line x1="675" y1="110" x2="703" y2="110"/>
+    <line x1="675" y1="170" x2="703" y2="170"/>
+  </g>
+  <text x="675" y="262" text-anchor="middle">collecting is written once for each source</text>
+</svg>
